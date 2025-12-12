@@ -1,0 +1,66 @@
+// ============================================
+// BASE - General styles
+// ============================================
+
+@use '../abstracts' as *;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: $bg-secondary;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+::selection {
+  background-color: $primary-200;
+  color: $primary-900;
+}
+
+// Scrollbar styling
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: $gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $gray-300;
+  border-radius: $border-radius-full;
+
+  &:hover {
+    background: $gray-400;
+  }
+}
+
+// Focus styles
+.focus-ring {
+  &:focus-visible {
+    outline: 2px solid $primary-500;
+    outline-offset: 2px;
+  }
+}
+
+// Container
+.container {
+  @include container;
+}
+
+// Screen reader only
+.sr-only {
+  @include visually-hidden;
+}

@@ -1,0 +1,21 @@
+// ============================================
+// MAIN STYLESHEET - MonQuartier
+// ============================================
+
+// Abstracts (variables, mixins, functions)
+@use 'abstracts' as *;
+
+// Base styles (reset, typography, base)
+@use 'base';
+
+// Layout styles
+@use 'layout';
+
+// Component styles
+@use 'components';
+
+// Page-specific styles
+@use 'pages';
+
+// Google Fonts - Inter (loaded via CSS)
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');

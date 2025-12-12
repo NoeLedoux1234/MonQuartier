@@ -1,0 +1,82 @@
+// ============================================
+// TYPOGRAPHY - Base styles
+// ============================================
+
+@use '../abstracts' as *;
+
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-normal;
+  color: $text-primary;
+}
+
+h1,
+.h1 {
+  @include heading-1;
+  color: $text-primary;
+  margin-bottom: $spacing-4;
+}
+
+h2,
+.h2 {
+  @include heading-2;
+  color: $text-primary;
+  margin-bottom: $spacing-3;
+}
+
+h3,
+.h3 {
+  @include heading-3;
+  color: $text-primary;
+  margin-bottom: $spacing-3;
+}
+
+h4,
+.h4 {
+  @include heading-4;
+  color: $text-primary;
+  margin-bottom: $spacing-2;
+}
+
+p {
+  margin-bottom: $spacing-4;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+a {
+  color: $primary-600;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $primary-700;
+  }
+}
+
+strong,
+b {
+  font-weight: $font-weight-semibold;
+}
+
+small {
+  font-size: $font-size-sm;
+}
+
+code {
+  font-family: $font-family-mono;
+  font-size: 0.9em;
+  padding: $spacing-1 $spacing-2;
+  background-color: $gray-100;
+  border-radius: $border-radius-sm;
+}
+
+blockquote {
+  padding-left: $spacing-4;
+  border-left: 4px solid $primary-500;
+  font-style: italic;
+  color: $text-secondary;
+}
